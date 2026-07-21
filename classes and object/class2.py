@@ -37,5 +37,5 @@ print(course.add_student(s1))
 print(course.add_student(s2))
 print(course.add_student(s3))
 
-print(course.student[1].name)
+print(course.student[1].grade)
 print(course.get_average_grade())
